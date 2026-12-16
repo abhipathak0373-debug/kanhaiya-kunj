@@ -11,7 +11,7 @@ export default defineConfig({
     react(),
     tailwindcss(),
     tsconfigPaths(),
-    nitro({ preset: "node-server" }),
+   nitro(),
   ],
   server: { host: "127.0.0.1", port: 8081, strictPort: true },
 });
